@@ -1,6 +1,0 @@
-{
-  "name": "aa - 見縫插針",
-  "description": "經典極簡黑白風格《aa》見縫插針休閒遊戲，支援自轉插針、精確碰撞檢測、無限關卡與音效回饋。",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
